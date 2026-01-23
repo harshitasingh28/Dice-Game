@@ -1,0 +1,23 @@
+*{
+    background-color: rgb(40, 40, 47);
+}
+body{
+    color: rgb(67, 183, 117);
+}
+h1{
+    font-size: 80px;
+}
+.dice{
+    font-size: 30px;
+    display: inline-block;
+}
+img{
+    height: 300px;
+    width: 300px;
+}
+.container{
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
